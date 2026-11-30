@@ -17,7 +17,7 @@ public class ParallaxBackground : MonoBehaviour
 
     void Update()
     {
-        distance += Time.deltaTime * speed;
+        distance += speed * Time.deltaTime;
         mat.SetTextureOffset("_MainTex", Vector2.right * distance);
     }
 }

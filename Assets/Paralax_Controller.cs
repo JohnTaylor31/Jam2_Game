@@ -12,7 +12,7 @@ public class Paralax_Controller : MonoBehaviour
 
     float furtherBack;
 
-    [Range(0.01f, 0.05f)]
+    [Range(0.001f, 0.05f)]
     public float paralaxSpeed;
 
     void Start()
