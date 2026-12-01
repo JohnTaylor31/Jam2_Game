@@ -9,9 +9,10 @@ public class Food : MonoBehaviour
     public int newFoodScore;
     public TMP_Text foodText;
 
+
     void Start()
     {
-        
+
     }
 
 
@@ -20,12 +21,6 @@ public class Food : MonoBehaviour
         
     }
 
-    //private void OnTriggerEnter2D(Collider2D collision)
-    //{
-    //    if (collision.gameObject.CompareTag("JunkFood"))
-    //    {
-    //        gameObject.SetActive(false);
-    //        Debug.Log("Junk Food Collected!");
-    //    }
-    //}
+
+
 }
